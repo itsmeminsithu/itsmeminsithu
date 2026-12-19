@@ -1,6 +1,6 @@
 # Min SiThu
 
-**Software Engineer & Tech Content Creator — Bangkok, Thailand**
+**Software Engineer & Tech Content Creator — Singapore**
 
 I build practical software for Myanmar users: Burmese language tools, offline-first web apps, WordPress products, and network utilities. I also write about technology every day at [minsithu.org](https://minsithu.org) and publish app and game guides at [guide4you.net](https://guide4you.net).
 
