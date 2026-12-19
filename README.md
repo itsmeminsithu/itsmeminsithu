@@ -1,43 +1,45 @@
 # Min SiThu
 
-**Senior Software Engineer — Full-stack · Bangkok, Thailand**
+**Software Engineer & Tech Content Creator — Bangkok, Thailand**
 
-I'm Min SiThu. I build software end to end: backend, data model, and the screens people use. Most of my work falls into four groups — Django web apps, Android and iOS apps, tools that run in the browser and work offline, and WordPress themes and sites.
+I build practical software for Myanmar users: Burmese language tools, offline-first web apps, WordPress products, and network utilities. I also write about technology every day at [minsithu.org](https://minsithu.org) and publish app and game guides at [guide4you.net](https://guide4you.net).
 
-I also write about tech. I run [minsithu.org](https://minsithu.org) and [guide4you.net](https://guide4you.net), and my portfolio is at [minsithu.org/portfolio](https://minsithu.org/portfolio/).
+## Featured projects
 
-## Projects I spend the most time on
+| Project | What it does |
+| --- | --- |
+| [MyanVoice](https://github.com/itsmeminsithu/MyanVoice) | Open-source Burmese narration speech model focused on exact pronunciation |
+| [Myan-OCR](https://github.com/itsmeminsithu/Myan-OCR) | Myanmar and English OCR with FastAPI, Tesseract, camera, upload, and PDF support |
+| [Slip](https://github.com/itsmeminsithu/Slip) | Offline money manager that reads receipts in the browser — [live demo](https://itsmeminsithu.github.io/Slip/) |
+| [Bangkok-Guru](https://github.com/itsmeminsithu/Bangkok-Guru) | WordPress travel theme and independent bookings plugin |
+| [MU-Send](https://github.com/itsmeminsithu/MU-Send) | Phone-to-phone messenger and file sharing over WebRTC, with no account or server |
+| [YayParKeyboard](https://github.com/itsmeminsithu/YayParKeyboard) | Myanmar keyboard for iOS and Android |
+| [NetCheck](https://github.com/itsmeminsithu/NetCheck) | Python network troubleshooting dashboard: ping, DNS, TCP port checks, and CSV export |
+| [ip-tracker](https://github.com/itsmeminsithu/ip-tracker) | IPv4, IPv6, MAC address, and public IP dashboard with an interactive 3D globe |
 
-| Project | What it does | Try it |
-| --- | --- | --- |
-| [MM POS Desk](https://github.com/itsmeminsithu/MM-POS-Desk-Inventory-Management) | Django / SQLite POS and inventory: workspaces, warehouses, stock movements, sales, receipts and returns | [Codespaces](https://codespaces.new/itsmeminsithu/MM-POS-Desk-Inventory-Management) |
-| [MM Learning Management](https://github.com/itsmeminsithu/MM-Learning-Management) | Django learning platform: courses, quizzes, certificates, instructor studio, receipt-based payments | [Codespaces](https://codespaces.new/itsmeminsithu/MM-Learning-Management) |
-| [NayYet](https://github.com/itsmeminsithu/nayyet) | Bilingual Myanmar calendar for web, Android and iOS: Gregorian / Myanmar dates, lunar phases, sabbath days, 12 monthly themes | [Live](https://itsmeminsithu.github.io/nayyet/) |
-| [Seit — Mind](https://github.com/itsmeminsithu/Seit---Mind) | Meditation and focus app for Android and web: sessions, breathing exercises, progress and streaks, original demo audio | [Live](https://itsmeminsithu.github.io/Seit---Mind/) |
-| [YayParKeyboard](https://github.com/itsmeminsithu/YayParKeyboard) | Myanmar keyboard for iOS and Android, with voice typing (Python FastAPI + Whisper backend) | [Repo](https://github.com/itsmeminsithu/YayParKeyboard) |
-| [MU-Send](https://github.com/itsmeminsithu/MU-Send) | Phone-to-phone messenger with no account and no server: pair by QR, chat and share files directly over WebRTC | [Live](https://itsmeminsithu.github.io/MU-Send/) |
-| [Slip](https://github.com/itsmeminsithu/Slip) | Offline money manager that reads receipts in the browser: amount, merchant, date and category, accounts, transfers and charts | [Live](https://itsmeminsithu.github.io/Slip/) |
+## More work
 
-## Other repos
+- [Myan-Chat-Support](https://github.com/itsmeminsithu/Myan-Chat-Support) — self-hosted live chat for PHP/MySQL sites, with a WordPress plugin
+- [MM POS Desk](https://github.com/itsmeminsithu/MM-POS-Desk-Inventory-Management) — POS and inventory management with sales reports and printable receipts
+- [MM Learning Management](https://github.com/itsmeminsithu/MM-Learning-Management) — Django learning platform with courses, quizzes, and certificates
+- [NayYet](https://github.com/itsmeminsithu/nayyet) — bilingual Myanmar calendar for Android, iOS, and the web
+- [MM-Rates](https://github.com/itsmeminsithu/MM-Rates) — Myanmar exchange-rate app for web, Android, and iOS
 
-- [ip-tracker](https://github.com/itsmeminsithu/ip-tracker) — Streamlit dashboard for IPv4, IPv6 and MAC addresses, with public IP detection and a 3D globe
-- [NetCheck](https://github.com/itsmeminsithu/NetCheck) — Streamlit network troubleshooting dashboard: ping, DNS, TCP port checks, baselines and CSV export
-- [burmese-handwriting](https://github.com/itsmeminsithu/burmese-handwriting) — Burmese handwriting trainer: draw on canvas, demo scoring, local progress, JSON export
-- [Burmese-Content-Writer](https://github.com/itsmeminsithu/Burmese-Content-Writer) — Burmese content drafting tool: categories, format, length and tone controls, drafts and local storage
-- [CMS-Pro](https://github.com/itsmeminsithu/CMS-Pro) — Admin panel: applications, service views, Excel backup / PDF manifest export and restore
-- [MM-Rates](https://github.com/itsmeminsithu/MM-Rates) — Myanmar exchange-rate app: one API, one interface, web, Android and iOS
-- [EVFM](https://github.com/itsmeminsithu/EVFM) and [MIn-SiThu-Magazine](https://github.com/itsmeminsithu/MIn-SiThu-Magazine) — WordPress themes
-- [valentine](https://github.com/itsmeminsithu/valentine) — Single-page interactive Valentine site ([Live](https://itsmeminsithu.github.io/valentine/))
+## Tools
 
-## Tools I use
+**Languages:** Python · TypeScript · JavaScript · PHP · Swift · Kotlin · Dart
 
-**Languages:** Python · TypeScript · JavaScript · PHP · Dart · Swift · Kotlin · HTML · CSS
-**Frameworks & platforms:** Django · React · Next.js · Vite · Flutter · Streamlit · WordPress
-**Delivery:** GitHub Actions · GitHub Pages · GitHub Codespaces · Docker
+**Frameworks and platforms:** Django · React · Vite · Flutter · Streamlit · WordPress · FastAPI
+
+**Delivery:** GitHub Actions · GitHub Pages · Docker
+
+## Writing
+
+- [minsithu.org](https://minsithu.org) — Burmese technology and computer science articles
+- [guide4you.net](https://guide4you.net) — app, game, and how-to guides
+- [Hashnode](https://itsmeminsithu.hashnode.dev) — English programming articles
 
 ## Contact
 
-- Portfolio: [minsithu.org/portfolio](https://minsithu.org/portfolio/)
 - Website: [minsithu.org](https://minsithu.org)
-- Guide4You: [guide4you.net](https://guide4you.net)
-- Facebook: [facebook.com/minsithuevfm](https://www.facebook.com/minsithuevfm)
+- Portfolio: [minsithu.org/portfolio](https://minsithu.org/portfolio/)
